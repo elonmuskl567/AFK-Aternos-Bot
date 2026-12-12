@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "NorthStarr.aternos.me:20551",
+    "port": 20551,
     "version": "",
     "try-creative": false
   },
